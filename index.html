@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#052a4f">
+  <meta name="description" content="Captain Darwin Adventures — private boat tours, fishing, snorkeling, Caye Caulker, Secret Beach, tarpon feeding and beach BBQ adventures from San Pedro, Belize.">
+  <title>Captain Darwin Adventures | San Pedro, Belize</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scrollProgress" class="scroll-progress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="nav-shell" id="navShell">
+    <a class="brand" href="#home" aria-label="Captain Darwin Adventures">
+      <div class="brand-badge">
+        <span class="brand-wave">≈</span>
+      </div>
+      <div>
+        <strong>CAPTAIN DARWIN</strong>
+        <span>ADVENTURES • SAN PEDRO</span>
+      </div>
+    </a>
+
+    <nav class="desktop-nav" id="desktopNav">
+      <a href="#home">Home</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#fishing">Fishing</a>
+      <a href="#reef">Snorkeling</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Book</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="nav-book magnetic" data-open-planner>PLAN MY DAY</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#home">Home</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#fishing">Fishing</a>
+      <a href="#reef">Snorkeling</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Book</a>
+      <button class="mobile-plan" data-open-planner>Build My Boat Day</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="waterCanvas" aria-hidden="true"></canvas>
+      <div class="hero-orb orb-a"></div>
+      <div class="hero-orb orb-b"></div>
+
+      <div class="hero-copy" data-reveal>
+        <div class="kicker"><span></span> SAN PEDRO • AMBERGRIS CAYE • BELIZE</div>
+        <h1>
+          YOUR DAY.<br>
+          <em>YOUR BOAT.</em><br>
+          YOUR BELIZE.
+        </h1>
+        <p>
+          Fishing, snorkeling, sharks, Caye Caulker, Secret Beach, fresh catch,
+          beach BBQs and private days on the Caribbean with Captain Darwin Adventures.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn primary magnetic" data-open-planner>BUILD MY ADVENTURE <b>↗</b></button>
+          <a class="btn ghost magnetic" href="#experiences">SEE THE TOURS <b>↓</b></a>
+        </div>
+
+        <div class="hero-meta">
+          <div><b>PRIVATE</b><span>Boat Days</span></div>
+          <div><b>LOCAL</b><span>San Pedro Guide</span></div>
+          <div><b>REAL</b><span>Belize Adventure</span></div>
+        </div>
+      </div>
+
+      <div class="hero-collage" id="heroCollage" aria-label="Captain Darwin Adventures photos">
+        <figure class="hero-photo hero-photo-a" data-depth="0.11">
+          <img src="images/boat-shallow-water.webp" alt="Boat anchored in shallow clear Belize water">
+          <figcaption>YOUR RIDE</figcaption>
+        </figure>
+        <figure class="hero-photo hero-photo-b" data-depth="0.17">
+          <img src="images/offshore-big-catch.webp" alt="Large fish caught during an offshore fishing trip">
+          <figcaption>OFFSHORE</figcaption>
+        </figure>
+        <figure class="hero-photo hero-photo-c" data-depth="0.08">
+          <img src="images/shark-snorkel.webp" alt="Snorkeling near nurse sharks in clear Caribbean water">
+          <figcaption>REEF LIFE</figcaption>
+        </figure>
+      </div>
+
+      <a class="scroll-down" href="#experiences"><span>SCROLL</span><i></i></a>
+    </section>
+
+    <section class="tour-ticker" aria-label="Tour highlights">
+      <div class="ticker-track">
+        <span>DEEP SEA FISHING</span><i>✦</i><span>SNORKELING</span><i>✦</i><span>CAYE CAULKER</span><i>✦</i><span>THE SPLIT</span><i>✦</i><span>SECRET BEACH</span><i>✦</i><span>BEACH BBQ</span><i>✦</i><span>TARPON FEEDING</span><i>✦</i><span>PRIVATE BOAT DAYS</span><i>✦</i>
+        <span>DEEP SEA FISHING</span><i>✦</i><span>SNORKELING</span><i>✦</i><span>CAYE CAULKER</span><i>✦</i><span>THE SPLIT</span><i>✦</i><span>SECRET BEACH</span><i>✦</i><span>BEACH BBQ</span><i>✦</i><span>TARPON FEEDING</span><i>✦</i><span>PRIVATE BOAT DAYS</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="intro section" id="experiences">
+      <div class="section-title" data-reveal>
+        <div>
+          <span class="eyebrow">CHOOSE YOUR KIND OF DAY</span>
+          <h2>ONE BOAT.<br><em>A LOT OF BELIZE.</em></h2>
+        </div>
+        <p>
+          Start from San Pedro and build a day around what your group actually wants to do.
+          Fish hard, snorkel the reef, cruise to Caye Caulker, stop at Secret Beach,
+          feed the tarpons, cook the catch—or mix it all together.
+        </p>
+      </div>
+
+      <div class="experience-grid">
+        <article class="experience-card tilt-card" data-tour="Deep Sea Fishing" data-reveal>
+          <img src="images/offshore-big-catch.webp" alt="Offshore fishing catch">
+          <div class="card-shade"></div>
+          <div class="card-num">01</div>
+          <div class="card-content">
+            <span>FISHING</span>
+            <h3>Deep Sea<br>Fishing</h3>
+            <p>Head offshore, chase the bite and make the catch the story of your trip.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+
+        <article class="experience-card tilt-card" data-tour="Snorkeling & Shark Stop" data-reveal>
+          <img src="images/snorkeling-sharks.webp" alt="Guests snorkeling in clear water with marine life">
+          <div class="card-shade"></div>
+          <div class="card-num">02</div>
+          <div class="card-content">
+            <span>REEF</span>
+            <h3>Snorkeling<br>& Sharks</h3>
+            <p>Slide into clear Caribbean water and experience the reef up close.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+
+        <article class="experience-card tilt-card" data-tour="Caye Caulker & The Split" data-reveal>
+          <img src="images/sharks-clear-water.webp" alt="Marine life visible through clear shallow water">
+          <div class="card-shade"></div>
+          <div class="card-num">03</div>
+          <div class="card-content">
+            <span>ISLAND DAY</span>
+            <h3>Caye Caulker<br>& The Split</h3>
+            <p>Cruise over, slow down, explore the island and enjoy one of Belize's classic stops.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+
+        <article class="experience-card tilt-card" data-tour="Catch & Cook Beach BBQ" data-reveal>
+          <img src="images/seafood-platter.webp" alt="Fresh seafood platter after a day on the water">
+          <div class="card-shade"></div>
+          <div class="card-num">04</div>
+          <div class="card-content">
+            <span>FOOD + BOAT</span>
+            <h3>Catch & Cook<br>Beach BBQ</h3>
+            <p>Catch it, cook it and enjoy the kind of Belize lunch you cannot get from a resort menu.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+
+        <article class="experience-card tilt-card" data-tour="Secret Beach by Boat" data-reveal>
+          <img src="images/boat-shallow-water.webp" alt="Boat in shallow Caribbean water">
+          <div class="card-shade"></div>
+          <div class="card-num">05</div>
+          <div class="card-content">
+            <span>CRUISE</span>
+            <h3>Secret Beach<br>By Boat</h3>
+            <p>Skip the road and arrive the right way—by water.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+
+        <article class="experience-card tilt-card" data-tour="Tarpon Feeding & Custom Stops" data-reveal>
+          <img src="images/shark-snorkel.webp" alt="Clear Belize water and marine life">
+          <div class="card-shade"></div>
+          <div class="card-num">06</div>
+          <div class="card-content">
+            <span>CUSTOM DAY</span>
+            <h3>Tarpons<br>& More</h3>
+            <p>Feed the tarpons, make extra stops and build a private boat day around your crew.</p>
+            <button class="card-add">+ ADD TO MY DAY</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="fishing-story" id="fishing">
+      <div class="story-media parallax-panel">
+        <img src="images/lobster-fish-catch.webp" alt="Lobster and fish catch laid out on a dock">
+        <div class="story-stamp">FRESH<br>CATCH</div>
+      </div>
+      <div class="story-copy" data-reveal>
+        <span class="eyebrow">FISHING FROM SAN PEDRO</span>
+        <h2>THE WATER<br><em>IS THE OFFICE.</em></h2>
+        <p>
+          From reef fishing to offshore runs, Captain Darwin Adventures is built for the
+          people who want to spend the day actually fishing—not watching the clock.
+        </p>
+        <div class="feature-list">
+          <button data-tour-pick="Deep Sea Fishing"><span>01</span> Deep sea / offshore fishing <b>+</b></button>
+          <button data-tour-pick="Reef Fishing"><span>02</span> Reef & local fishing <b>+</b></button>
+          <button data-tour-pick="Lobster & Seasonal Catch"><span>03</span> Lobster & seasonal catch <b>+</b></button>
+          <button data-tour-pick="Catch & Cook Beach BBQ"><span>04</span> Catch, cook & eat <b>+</b></button>
+        </div>
+        <button class="btn dark magnetic" data-open-planner>PLAN A FISHING DAY <b>↗</b></button>
+      </div>
+    </section>
+
+    <section class="catch-strip">
+      <div class="catch-track" id="catchTrack">
+        <figure><img src="images/barracuda-catch.webp" alt="Large barracuda style fish caught near dock"><figcaption>BIG BITES</figcaption></figure>
+        <figure><img src="images/lobsters-dock.webp" alt="Fresh lobster catch on a dock"><figcaption>LOBSTER DAYS</figcaption></figure>
+        <figure><img src="images/guest-fishing-catch.webp" alt="Guest holding two large colorful fish"><figcaption>YOUR CATCH</figcaption></figure>
+        <figure><img src="images/offshore-big-catch.webp" alt="Large offshore fish catch"><figcaption>OFFSHORE</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="reef-section" id="reef">
+      <div class="reef-bg" id="reefBg">
+        <img src="images/snorkeling-sharks.webp" alt="Snorkeling in clear Belize water">
+      </div>
+      <div class="reef-overlay"></div>
+      <div class="reef-content" data-reveal>
+        <span class="eyebrow light">GET IN THE WATER</span>
+        <h2>THIS IS WHY<br><em>YOU CAME TO BELIZE.</em></h2>
+        <p>
+          Clear water, sharks below, reef life everywhere and a captain who knows where to stop.
+          Snorkeling can be its own trip or part of a full custom day.
+        </p>
+        <button class="btn white magnetic" data-tour-pick="Snorkeling & Shark Stop">ADD SNORKELING <b>+</b></button>
+      </div>
+      <div class="reef-floating-card" data-reveal>
+        <span>CARIBBEAN WATER</span>
+        <strong>LOOK<br>DOWN.</strong>
+        <p>The view is better under the boat.</p>
+      </div>
+    </section>
+
+    <section class="food-section section">
+      <div class="food-copy" data-reveal>
+        <span class="eyebrow">CATCH IT • COOK IT • EAT IT</span>
+        <h2>FROM THE SEA<br><em>TO THE TABLE.</em></h2>
+        <p>
+          Fresh lobster, fish, corn, island flavors and good people around the table.
+          The food can be just as memorable as the fishing.
+        </p>
+        <div class="mini-stats">
+          <div><strong>FRESH</strong><span>Catch</span></div>
+          <div><strong>LOCAL</strong><span>Flavor</span></div>
+          <div><strong>ZERO</strong><span>Fancy Rules</span></div>
+        </div>
+      </div>
+      <div class="food-gallery">
+        <figure class="food-a tilt-card" data-reveal><img src="images/seafood-platter.webp" alt="Fresh Belize seafood platter"></figure>
+        <figure class="food-b tilt-card" data-reveal><img src="images/boat-seafood-cook.webp" alt="Seafood and corn cooking on the boat"></figure>
+        <figure class="food-c tilt-card" data-reveal><img src="images/lobster-dinner.webp" alt="Group enjoying a lobster meal together"></figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-title gallery-title" data-reveal>
+        <div>
+          <span class="eyebrow light">REAL DAYS ON THE WATER</span>
+          <h2>THE CAMERA ROLL<br><em>SAYS IT ALL.</em></h2>
+        </div>
+        <p>Every image in this gallery is from the photos you provided. Click any photo to open the full-screen viewer.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="planner-banner" id="contact">
+      <div class="planner-bg"><img src="images/boat-shallow-water.webp" alt="Boat in shallow water near San Pedro Belize"></div>
+      <div class="planner-shade"></div>
+      <div class="planner-content" data-reveal>
+        <span class="eyebrow light">START IN SAN PEDRO</span>
+        <h2>LET'S BUILD<br><em>YOUR BOAT DAY.</em></h2>
+        <p>
+          Pick your must-dos and send Captain Darwin the plan. Fishing? Sharks?
+          Caye Caulker? Secret Beach? BBQ? Put it all together.
+        </p>
+        <div class="planner-actions">
+          <button class="btn primary magnetic" data-open-planner>OPEN TRIP BUILDER <b>↗</b></button>
+          <a class="btn glass magnetic" href="https://www.facebook.com/profile.php?id=61581084912817" target="_blank" rel="noopener">FACEBOOK PAGE <b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span>CAPTAIN</span>
+        <strong>DARWIN</strong>
+        <em>ADVENTURES</em>
+      </div>
+      <p>Private boat adventures from San Pedro, Ambergris Caye, Belize.</p>
+    </div>
+    <div class="footer-links">
+      <div><b>EXPLORE</b><a href="#experiences">Tours</a><a href="#fishing">Fishing</a><a href="#reef">Snorkeling</a><a href="#gallery">Gallery</a></div>
+      <div><b>DESTINATIONS</b><span>Caye Caulker</span><span>The Split</span><span>Secret Beach</span><span>San Pedro</span></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Captain Darwin Adventures</span>
+      <span>San Pedro • Belize</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">←</button>
+    <div class="lightbox-stage">
+      <img id="lightboxImage" alt="">
+      <div class="lightbox-caption"><span id="lightboxCount"></span><strong id="lightboxTitle"></strong></div>
+    </div>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">→</button>
+  </div>
+
+  <div class="planner-modal" id="plannerModal" aria-hidden="true">
+    <div class="planner-modal-card">
+      <button class="planner-close" id="plannerClose" aria-label="Close">×</button>
+      <div class="planner-modal-head">
+        <span class="eyebrow">CUSTOM BOAT DAY</span>
+        <h2>WHAT DO YOU<br><em>WANT TO DO?</em></h2>
+        <p>Select the experiences you want. Your plan updates live.</p>
+      </div>
+
+      <div class="planner-options" id="plannerOptions">
+        <button data-option="Deep Sea Fishing"><i>01</i><span>Deep Sea Fishing</span><b>+</b></button>
+        <button data-option="Reef Fishing"><i>02</i><span>Reef Fishing</span><b>+</b></button>
+        <button data-option="Snorkeling & Sharks"><i>03</i><span>Snorkeling & Sharks</span><b>+</b></button>
+        <button data-option="Caye Caulker & The Split"><i>04</i><span>Caye Caulker & The Split</span><b>+</b></button>
+        <button data-option="Secret Beach"><i>05</i><span>Secret Beach</span><b>+</b></button>
+        <button data-option="Feed the Tarpons"><i>06</i><span>Feed the Tarpons</span><b>+</b></button>
+        <button data-option="Catch & Cook / Beach BBQ"><i>07</i><span>Catch & Cook / Beach BBQ</span><b>+</b></button>
+      </div>
+
+      <div class="planner-form">
+        <label><span>TRAVEL DATE</span><input id="tripDate" type="date"></label>
+        <label><span>GROUP SIZE</span><input id="groupSize" type="number" min="1" max="30" placeholder="4"></label>
+      </div>
+
+      <div class="trip-summary">
+        <span>YOUR PLAN</span>
+        <p id="tripSummary">Pick at least one experience above.</p>
+      </div>
+
+      <div class="planner-modal-actions">
+        <button class="btn primary" id="copyPlan">COPY TRIP REQUEST</button>
+        <a class="btn facebook" href="https://www.facebook.com/profile.php?id=61581084912817" target="_blank" rel="noopener">MESSAGE ON FACEBOOK ↗</a>
+      </div>
+      <div class="copy-note" id="copyNote">Copied — paste it into your Facebook message.</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
